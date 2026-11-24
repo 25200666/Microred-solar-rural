@@ -25,7 +25,7 @@ Muchas comunidades rurales usan paneles solares con batería, pero no tienen for
 
 | Componente | Interfaz | Función |
 |---|---|---|
-| Raspberry Pi Pico 2 W | — | Microcontrolador (RP2350) |
+| Raspberry Pico 2 W | — | Microcontrolador (RP2350) |
 | INA219 (panel) | I2C | Voltaje y corriente del panel |
 | INA219 (batería) | I2C | Voltaje y corriente de la batería |
 | BH1750 | I2C | Irradiancia |
